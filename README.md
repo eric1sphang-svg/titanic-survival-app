@@ -22,3 +22,8 @@ pip install -r requirements.txt
 python train_model.py
 streamlit run app.py
 ```
+
+## Links
+
+https://github.com/eric1sphang-svg/titanic-survival-app
+https://titanic-survival-app-eric.streamlit.app/
